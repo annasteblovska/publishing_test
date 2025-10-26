@@ -15,6 +15,7 @@ import 'material-icons/iconfont/material-icons.css';
 import 'flag-icons/css/flag-icons.min.css';
 import '@/tailwind.css';
 import '@/sass/styles.scss';
+import { title } from 'process';
 
 // register common helpers
 Handlebars.registerHelper('eq', (a, b) => a === b);
@@ -27,14 +28,20 @@ const getProps = (name) => {
   };
 
   const perTemplate = {
-    nav: {},
-    header: {},
-    main: {},
-    footer: {},
-  };
+//     nav: {
+//   menuItems {
+//   { title Google "href": https:/www.google.com };
+//   { title YouTobe"href": https:/www.youtobe.com };
+//   { title viteConfig"href":https:/vite.dev };
+// },
+// };
+//     header: {},
+//     main: {},
+//     footer: {},
+//   };
 
-  return { ...shared, ...(perTemplate[name] || {}) };
-};
+//   return { ...shared, ...(perTemplate[name] || {}) };
+// };
 
 // mount root
 const mount = document.getElementById('app');
